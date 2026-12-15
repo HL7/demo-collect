@@ -90,7 +90,7 @@ Usage: #definition
 * item[=].item[=].repeats = true
 * item[=].item[=].linkId = "RAE1.2-HOL"
 * item[=].item[=].text = "Please tell us your background. Check all that apply"
-* item[=].item[=].enableWhen.answerCoding = urn:oid:2.16.840.1.113883.6.238#2131-1
+* item[=].item[=].enableWhen.answerCoding = urn:oid:2.16.840.1.113883.6.238#2135-2
 * item[=].item[=].enableWhen.question = "RAE-1.1"
 * item[=].item[=].enableWhen.operator = #=
 * item[=].item[=].enableBehavior = #all
